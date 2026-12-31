@@ -1,0 +1,21 @@
+{
+  "name": "student-freelance-hub",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Student Freelance Hub – An AI-Supported Student Opportunity Ecosystem",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "build:server": "npm --prefix server run build",
+    "build:client": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "db:schema": "node -e \"console.log('Run: psql $DATABASE_URL -f server/db/schema.sql')\"",
+    "db:seed": "node -e \"console.log('Run: psql $DATABASE_URL -f server/db/seed.sql')\"",
+    "install:all": "npm --prefix server install && npm --prefix client install"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
